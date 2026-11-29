@@ -27,7 +27,7 @@ Assignment3/
 | Roll No.    | Name             | Role   | Vercel URL  | GitHub URL             |
 | --- | --- | --- | --- | --- |
 | 04072413031 | Benazir          | Member | https://... | https://github.com/... |
-| 04072413xyz | Amna Abaid Ullah | Member | https://... | https://github.com/... |
+| 04072413xyz | Amna Abaid Ullah | Member | https://wad-324.vercel.app/Assignment3/| https://github.com/AmnaAbaidUllah-cmd/WAD-324 |
 | 04072413018 | Ruqia Rasooli    | Member | https://... | https://github.com/... |
 
 # Contributions
